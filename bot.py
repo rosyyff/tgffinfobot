@@ -73,7 +73,7 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(mess
 log = logging.getLogger("ffinfo")
 
 BOT_TOKEN = os.getenv("BOT_TOKEN", "")
-INFO_API = os.getenv("INFO_API", "https://rosyyinfo-kappa.vercel.app/info")
+INFO_API = os.getenv("INFO_API", "rosyyinfo-production.up.railway.app/info")
 ITEM_API = os.getenv("ITEM_API", "https://starexx.vercel.app/api/items")
 WATERMARK = os.getenv("WATERMARK", "SK")
 # Icon CDNs (PNG first; WEBP is converted with Pillow)
